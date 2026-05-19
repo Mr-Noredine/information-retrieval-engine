@@ -13,6 +13,7 @@ notebooks/
   evaluation_metrics.ipynb
 reports/
   information_retrieval_project_report.docx
+  information_retrieval_project_report.pdf
 submissions/
   final_submission.csv
 ```
@@ -21,7 +22,8 @@ submissions/
 
 - `notebooks/retrieval_pipeline_best_run.ipynb`: main notebook used for the best run.
 - `notebooks/evaluation_metrics.ipynb`: notebook used to evaluate retrieval results.
-- `reports/information_retrieval_project_report.docx`: project report.
+- `reports/information_retrieval_project_report.docx`: editable project report.
+- `reports/information_retrieval_project_report.pdf`: PDF version of the project report.
 - `submissions/final_submission.csv`: final Kaggle submission file.
 
 ## Submission format
